@@ -7,12 +7,14 @@ Telecommunications Engineering student at the Polytechnic University of Valencia
 ---
 
 ### 📂 Featured Projects
-- 🔗 [boleiro.app](https://www.boleiro.app/)
+- 🔗 [TinyML on STM32](https://github.com/alexlopezazorin/stm32-digit-recognition)
+- 🔗 [TinyML on STM32 v2](https://github.com/alexlopezazorin/stm32-wake-word)
 - 🔗 [1st Place at AI Cheftreff Hackaton 2026](https://github.com/alexandermk04/bogosort-fls-26) by [BCG Platinion](https://www.bcgplatinion.com)
 - 🔗 [1st Place at TechEurope Berlin Hackaton 2026](https://github.com/RedHoven/tectum) by [Reonic](https://reonic.com)
+- 🔗 [boleiro.app](https://www.boleiro.app/) (Digital Twin for Language Teachers)
+- 🔗 [AI chess Engine](https://github.com/alexlopezazorin/AI-chess-engine)
 - 🔗 [Bank Fraud Detection System - ML Python](https://github.com/alexlopezazorin/bank_fraud_detection)
-- 🔗 [Microprocessor RISC-V design - System Verilog](https://github.com/alexlopezazorin/RISC-V_design)
-- 🔗 [Android Application for Tracking Calories - JavaScript](https://github.com/alexlopezazorin/Calories_Tracker)
+
 
 ---
 

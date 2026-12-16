@@ -13,7 +13,6 @@ Telecommunications Engineering student at the Polytechnic University of Valencia
 - 🔗 [1st Place at TechEurope Berlin Hackaton 2026](https://github.com/RedHoven/tectum) by [Reonic](https://reonic.com)
 - 🔗 [boleiro.app](https://www.boleiro.app/) (Digital Twin for Language Teachers)
 - 🔗 [AI chess Engine](https://github.com/alexlopezazorin/AI-chess-engine)
-- 🔗 [Bank Fraud Detection System - ML Python](https://github.com/alexlopezazorin/bank_fraud_detection)
 
 
 ---
